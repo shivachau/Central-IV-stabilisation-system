@@ -1,5 +1,9 @@
 # Central-IV-stabilisation-system
 # Passive, Event-Aware Docking & Stabilization System for Central IV Lines
+## Summary
+A passive, event-aware stabilization system that governs mechanical
+force transfer at the tissue–device interface and makes unobserved
+mechanical insults clinically visible.
 
 ## Problem Context
 Central intravenous (IV) lines are typically stabilized using static
